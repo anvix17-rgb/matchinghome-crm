@@ -1,0 +1,14 @@
+# 배포에서 제외 (사이트에 필요한 것만 올라가게)
+*.md
+*.bat
+*.py
+*.pyc
+*.zip
+*.txt
+*.csv
+*.xlsx
+__pycache__
+db
+.gitignore
+부동산-CRM.html
+dangi-manager

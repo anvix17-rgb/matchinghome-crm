@@ -1,0 +1,40 @@
+# OS / 편집기
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# 빌드/캐시
+node_modules/
+.vercel/
+
+# 비밀키·환경변수 (절대 커밋 금지)
+.env
+.env.*
+.env.local
+.env.*.local
+*.key
+secrets.*
+supabase-key.txt
+*supabase*key*.txt
+
+# 업로드/백업 데이터(개인정보 포함 가능 — 커밋 금지)
+*.xlsx
+*.xls
+*.csv
+*.vcf
+백업/
+backup/
+
+.vercel
+
+# 통화시간/다운로드 작업용 임시 스크립트(세션 한정)
+force_dl.ps1
+fulltime.ps1
+check_dl.ps1
+size_sum.ps1
+download_pin.ps1
+run_fulltime.bat
+*_result.txt
+*_progress.txt
